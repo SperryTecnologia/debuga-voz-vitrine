@@ -251,7 +251,7 @@ Leia mais em [docs/seguranca.md](docs/seguranca.md). Para avisar sobre uma falha
 
 | Quando | O que aconteceu |
 |---|---|
-| Dezembro de 2026, início | Começo do projeto e primeira ligação real atendida pela assistente |
+| Dezembro de 2026, início | Começo da edição na nuvem, sobre uma central que já tinha piloto interno desde novembro de 2026, e primeira ligação real atendida pela assistente |
 | Dezembro de 2026 | Loja no ar: contratação, pagamento e escolha do número sem falar com ninguém |
 | Dezembro de 2026 | Painel do cliente, ramais com áudio criptografado e menu por teclas |
 | Dezembro de 2026 | Recado por conversa, resumo das ligações e integração com dez sistemas de CRM |
@@ -281,9 +281,10 @@ A versão com datas está em [docs/linha-do-tempo.md](docs/linha-do-tempo.md).
 | **Assinar** | [assinar.debuga.ai](https://assinar.debuga.ai) |
 | **Painel do cliente** | [app.debuga.ai](https://app.debuga.ai/entrar) |
 | **Demonstração por telefone e WhatsApp** | (51) 2042-0008 |
-| **Empresa** | [Sperry Tecnologia](https://sperrytecnologia.com.br) · [perfil no GitHub](https://github.com/SperryTecnologia) |
+| **Empresa** | [Sperry Tecnologia](https://www.sperrytecnologia.com.br) · [perfil no GitHub](https://github.com/SperryTecnologia) |
 | **Termos e privacidade** | [termos](https://voz.debuga.ai/termos) · [privacidade](https://voz.debuga.ai/privacidade) |
 | **Mais respostas** | [perguntas frequentes](docs/perguntas-frequentes.md) |
+| **Ecossistema Debuga** | [debuga-ecosystem](https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/README.pt-BR.md) |
 
 <p align="center"><img src="assets/divisor.svg" alt="" width="100%" /></p>
 

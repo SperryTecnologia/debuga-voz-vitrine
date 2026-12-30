@@ -1,5 +1,7 @@
 # Aviso de falha de segurança · Security reporting
 
+[Voltar ao início](README.md) · [Back to overview](README.en.md)
+
 ## Português
 
 Este repositório não contém o código do Debuga Voz. Mesmo assim, queremos saber se você encontrou uma falha no produto.

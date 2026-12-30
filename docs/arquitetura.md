@@ -89,8 +89,8 @@ Ninguém da nossa equipe precisa entrar no meio. Do pagamento ao número atenden
 - **Um repositório só,** dividido em aplicações (loja e central) e em blocos menores reutilizáveis: cobrança, saldo de minutos, histórico de ligações, horários de atendimento, ramais, integrações e monitoramento.
 - **Testes automáticos** em cada bloco e testes do caminho inteiro, da contratação até o encerramento da conta.
 - **Publicação com versão.** Cada entrega tem número, pode ser conferida e pode ser desfeita.
-- **Recurso novo nasce desligado.** Primeiro é provado em ligação real, depois é aberto para os clientes.
-- **Teste de carga** antes de abrir as vendas, com milhares de ramais registrados e dezenas de ligações ao mesmo tempo.
+- **Recurso novo nasce desligado.** Os recursos são provados em ligação real antes de serem abertos aos clientes.
+- **Teste de carga** em ambiente de teste, antes de abrir as vendas, com milhares de ramais registrados e dezenas de ligações ao mesmo tempo.
 
 ## O que não está nesta página
 

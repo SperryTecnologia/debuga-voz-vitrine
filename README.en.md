@@ -125,7 +125,7 @@ flowchart LR
   </tr>
 </table>
 
-<sub>Screens use sample data and are shown in Portuguese, the language of the panel today. No customer data appears in this repository. Click to enlarge.</sub>
+<sub>Screens use sample data. These screenshots come from the Portuguese version of the panel, which also has an English version. No customer data appears in this repository. Click to enlarge.</sub>
 
 ## Who it is for
 
@@ -251,7 +251,7 @@ Read more in [docs/en/security.md](docs/en/security.md). To report an issue, see
 
 | When | What happened |
 |---|---|
-| Early December 2026 | Project start and first real call answered by the assistant |
+| Early December 2026 | Cloud edition start, on top of a phone system that had been in an internal pilot since November 2026, and first real call answered by the assistant |
 | December 2026 | Store live: sign-up, payment and number choice with no human in the loop |
 | December 2026 | Customer panel, extensions with encrypted audio, and keypad menu |
 | December 2026 | Messages by conversation, call summaries, and integration with ten CRM systems |
@@ -281,9 +281,10 @@ The dated version is in [docs/en/timeline.md](docs/en/timeline.md).
 | **Subscribe** | [assinar.debuga.ai](https://assinar.debuga.ai) |
 | **Customer panel** | [app.debuga.ai](https://app.debuga.ai/entrar) |
 | **Demo by phone and WhatsApp** | +55 (51) 2042-0008 |
-| **Company** | [Sperry Tecnologia](https://sperrytecnologia.com.br) · [GitHub profile](https://github.com/SperryTecnologia) |
+| **Company** | [Sperry Tecnologia](https://www.sperrytecnologia.com.br) · [GitHub profile](https://github.com/SperryTecnologia) |
 | **Terms and privacy** | [terms](https://voz.debuga.ai/termos) · [privacy](https://voz.debuga.ai/privacidade) |
 | **More answers** | [FAQ](docs/en/faq.md) |
+| **Debuga ecosystem** | [debuga-ecosystem](https://github.com/SperryTecnologia/debuga-ecosystem) |
 
 <p align="center"><img src="assets/divisor.svg" alt="" width="100%" /></p>
 

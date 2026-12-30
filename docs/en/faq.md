@@ -26,7 +26,7 @@ Yes, a landline with your city's area code, among those available. If there is n
 Yes, if it is a Brazilian landline. Mobile and toll-free numbers are not accepted.
 
 **Is the panel in English?**
-Today the panel and the sign-up are in Portuguese. English is in progress.
+Yes. The site, the store and the panel have an English version. The assistant speaks Brazilian Portuguese.
 
 ## Answering
 
@@ -91,4 +91,4 @@ Debuga Voz is a closed-source product. This repository is the public overview.
 For support, use the product channels. To report a security issue, see [SECURITY.md](../../SECURITY.md).
 
 **Who makes Debuga Voz?**
-[Sperry Tecnologia](https://sperrytecnologia.com.br) (I SPERRY LTDA), based in Porto Alegre, Brazil.
+[Sperry Tecnologia](https://www.sperrytecnologia.com.br) (I SPERRY LTDA), based in Porto Alegre, Brazil.

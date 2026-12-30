@@ -88,4 +88,4 @@ O Debuga Voz é um produto de código fechado. Este repositório é a apresenta�
 Para suporte, use os canais do produto. Para avisar sobre uma falha de segurança, veja [SECURITY.md](../SECURITY.md).
 
 **Quem faz o Debuga Voz?**
-A [Sperry Tecnologia](https://sperrytecnologia.com.br) (I SPERRY LTDA), de Porto Alegre/RS.
+A [Sperry Tecnologia](https://www.sperrytecnologia.com.br) (I SPERRY LTDA), de Porto Alegre/RS.

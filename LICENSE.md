@@ -1,5 +1,7 @@
 # Direitos · Rights
 
+[Voltar ao início](README.md) · [Back to overview](README.en.md)
+
 ## Português
 
 © 2026 Sperry Tecnologia (I SPERRY LTDA), CNPJ 48.370.867/0001-65. Todos os direitos reservados.
